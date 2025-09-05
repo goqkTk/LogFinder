@@ -2,7 +2,13 @@
   "name": "logfinder",
   "displayName": "LogFinder",
   "description": "",
-  "version": "0.0.1",
+  "publisher": "goqkTk",
+  "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/goqkTk/LogFinder.git"
+  },
+  "license": "MIT",
   "engines": {
     "vscode": "^1.103.0"
   },
