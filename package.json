@@ -3,14 +3,14 @@
   "displayName": "LogFinder",
   "description": "",
   "publisher": "goqkTk",
-  "version": "0.0.2",
+  "version": "0.0.4",
   "repository": {
     "type": "git",
     "url": "https://github.com/goqkTk/LogFinder.git"
   },
   "license": "MIT",
   "engines": {
-    "vscode": "^1.103.0"
+    "vscode": "^1.74.0"
   },
   "categories": [
     "Other"
